@@ -20,9 +20,7 @@ I'm using Python3.5 with the Adafruit WS2801 library to control the strip. Insta
 Initializing the controller is as simple as calling on the WS2801's constructor-method with our SPI-ids and the amount of LEDs are on the strip. Mine has 160, so the initialization looks like this:
 ```python
 import Adafruit_WS2801
-
 from Adafruit_GPIO import SPI
-
 
 leds = Adafruit_WS2801.WS2801Pixels(160, spi=SPI.SpiDev(0, 0))
 ```
