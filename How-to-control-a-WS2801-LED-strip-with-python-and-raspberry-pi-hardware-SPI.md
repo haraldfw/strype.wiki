@@ -28,6 +28,7 @@ leds = Adafruit_WS2801.WS2801Pixels(160, spi=SPI.SpiDev(0, 0))
 ## Setting colors
 Setting a color is now as simple as calling on of the `set`-methods on all the indices you want to set and then calling `show()` afterwards.
 ```python
+leds.clear()
 for i in range(160):
     leds.set_pixel_rgb(i, 0, 255, 127)
 leds.show()
