@@ -2,7 +2,7 @@ This article describes how I used the Adafruit_WS2801 python library to control 
 
 # Wiring
 
-For this example we'll be using spidev 0, 0. On this overview notice pins GPIO10 and GPIO11, these are the pins we'll be connecting to the led-strip's CK and SI inputs. 
+For this example we'll be using spidev 0, 0. On this overview notice pins GPIO10 and GPIO11, these are the pins we'll be connecting to the led-strip's CI and SI inputs. 
 
 ![Raspberry pi BCM pins overview](https://pinout.xyz/resources/raspberry-pi-pinout.png)
 
