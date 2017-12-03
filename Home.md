@@ -30,4 +30,4 @@ mixer = alsamixer
 output = tee name=t ! queue ! audioresample ! alsasink device="hw:0,0" t. ! queue ! audioresample ! alsasink device="hw:1,0"
 ```
 
-This is the command that works for me. But you might have to change the `hw:0,0` devices to the devices that exist on your Pi.
+This is the command that works for me. But you might have to change the `hw:<x>,<y>` devices to the devices that exist on your Pi.
