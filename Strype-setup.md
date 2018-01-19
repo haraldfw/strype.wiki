@@ -67,7 +67,7 @@ ALSA lib pcm_dmix.c:1052:(snd_pcm_dmix_open) unable to open slave
 
 The lines to notice are the ones with the `maxInputChannels` value equal to the number of channels your device should have, this will almost always be `2`, as in stereo.
 ```
-{'index': 1, 'maxOutputChannels': 32, 'name': 'Loopback: PCM (hw:0,1)', 'maxInputChannels': 2}
+{'index': 1, 'name': 'Loopback: PCM (hw:0,1)', 'maxInputChannels': 2, 'maxOutputChannels': 32}
 ```
 
 Take note of the value of `index`. This is the index you want to configure strype to read from the configuration value `audio.device-index`. If you only have multiple lines in the output where the `maxInputChannels` value is equal to the number of channels the device should have, you will have to specify an index in the configuration, but if you only have one, you can leave `audio.device-index` to the value `auto`, strype will then automatically detect and use that interface.
