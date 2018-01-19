@@ -51,23 +51,18 @@ ALSA lib pcm.c:2495:(snd_pcm_open_noupdate) Unknown PCM cards.pcm.modem
 ALSA lib pcm.c:2495:(snd_pcm_open_noupdate) Unknown PCM cards.pcm.phoneline
 ALSA lib pcm.c:2495:(snd_pcm_open_noupdate) Unknown PCM cards.pcm.phoneline
 ALSA lib pcm_dmix.c:1052:(snd_pcm_dmix_open) unable to open slave
-Cannot connect to server socket err = No such file or directory
-Cannot connect to server request channel
-jack server is not running or cannot be started
-JackShmReadWritePtr::~JackShmReadWritePtr - Init not done for -1, skipping unlock
-JackShmReadWritePtr::~JackShmReadWritePtr - Init not done for -1, skipping unlock
-{'index': 0, 'maxOutputChannels': 32, 'name': 'Loopback: PCM (hw:0,0)', 'maxInputChannels': 32}
-{'index': 1, 'maxOutputChannels': 32, 'name': 'Loopback: PCM (hw:0,1)', 'maxInputChannels': 2}
-{'index': 2, 'maxOutputChannels': 2, 'name': 'bcm2835 ALSA: - (hw:1,0)', 'maxInputChannels': 0}
-{'index': 3, 'maxOutputChannels': 0, 'name': 'sysdefault', 'maxInputChannels': 128}
-{'index': 4, 'maxOutputChannels': 32, 'name': 'front', 'maxInputChannels': 0}
-{'index': 5, 'maxOutputChannels': 32, 'name': 'surround21', 'maxInputChannels': 32}
-{'index': 6, 'maxOutputChannels': 32, 'name': 'surround40', 'maxInputChannels': 0}
-{'index': 7, 'maxOutputChannels': 32, 'name': 'surround41', 'maxInputChannels': 0}
-{'index': 8, 'maxOutputChannels': 32, 'name': 'surround50', 'maxInputChannels': 0}
-{'index': 9, 'maxOutputChannels': 32, 'name': 'surround51', 'maxInputChannels': 0}
-{'index': 10, 'maxOutputChannels': 32, 'name': 'surround71', 'maxInputChannels': 0}
-{'index': 11, 'maxOutputChannels': 32, 'name': 'default', 'maxInputChannels': 32}
+{'index': 0, 'name': 'Loopback: PCM (hw:0,0)', 'maxInputChannels': 32, 'maxOutputChannels': 32}
+{'index': 1, 'name': 'Loopback: PCM (hw:0,1)', 'maxInputChannels': 2, 'maxOutputChannels': 32}
+{'index': 2, 'name': 'bcm2835 ALSA: - (hw:1,0)', 'maxInputChannels': 0, 'maxOutputChannels': 2}
+{'index': 3, 'name': 'sysdefault', 'maxInputChannels': 128, 'maxOutputChannels': 0}
+{'index': 4, 'name': 'front', 'maxInputChannels': 0, 'maxOutputChannels': 32}
+{'index': 5, 'name': 'surround21', 'maxInputChannels': 32, 'maxOutputChannels': 32}
+{'index': 6, 'name': 'surround40', 'maxInputChannels': 0, 'maxOutputChannels': 32}
+{'index': 7, 'name': 'surround41', 'maxInputChannels': 0, 'maxOutputChannels': 32}
+{'index': 8, 'name': 'surround50', 'maxInputChannels': 0, 'maxOutputChannels': 32}
+{'index': 9, 'name': 'surround51', 'maxInputChannels': 0, 'maxOutputChannels': 32}
+{'index': 10, 'name': 'surround71', 'maxInputChannels': 0, 'maxOutputChannels': 32}
+{'index': 11, 'name': 'default', 'maxInputChannels': 32, 'maxOutputChannels': 32}
 ```
 
 The lines to notice are the ones with the `maxInputChannels` value equal to the number of channels your device should have, this will almost always be `2`, as in stereo.
